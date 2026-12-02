@@ -4,4 +4,4 @@ This is what the fox says **AHHHHH**
 
 *Fancy!*
 
-![image](https://raw.githubusercontent.com/Codecademy/docs/main/media/codey.jpg 'Codey, the Codecademy mascot, drinking bubble tea')]
+![image](https://raw.githubusercontent.com/Codecademy/docs/main/media/codey.jpg 'Codey, the Codecademy mascot, drinking bubble tea')
