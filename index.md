@@ -4,4 +4,4 @@ This is what the fox says **AHHHHH**
 
 *Fancy!*
 
-Click for Parrot: ![Party Parrot](https://cultofthepartyparrot.com)
+![image](https://raw.githubusercontent.com/Codecademy/docs/main/media/codey.jpg 'Codey, the Codecademy mascot, drinking bubble tea')](https://codecademy.com)
